@@ -1,0 +1,14 @@
+[
+  {
+    "file": "samples/example.wav",
+    "label_idx": 0
+  },
+  {
+    "file": "samples/example.wav",
+    "label_idx": 4
+  },
+  {
+    "file": "samples/example.wav",
+    "label_idx": 7
+  }
+]
